@@ -21,7 +21,7 @@
     "supertest": "^6.3.3",
     "ts-jest": "^29.2.5",
     "ts-standard": "^12.0.0",
-    "typescript": "4.9.5",
+    "typescript": "^5.9.3",
     "wait-for-expect": "^3.0.2"
   },
   "dependencies": {
@@ -52,7 +52,7 @@
     "graphql-shield": "^7.5.0",
     "graphql-tag": "^2.12.6",
     "graphql-type-json": "^0.3.2",
-    "i18n-iso-countries": "^7.5.0",
+    "i18n-iso-countries": "^7.14.0",
     "immer": "^9.0.15",
     "jsonwebtoken": "^8.5.1",
     "jwks-rsa": "^2.1.4",
@@ -109,6 +109,6 @@
   },
   "type": "module",
   "engines": {
-    "node": ">=18.20.0 <19"
+    "node": ">=18.20.0"
   }
 }
